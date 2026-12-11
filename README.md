@@ -63,11 +63,9 @@ So far, the plug-in has only been tested on Windows with GIMP 3.2.8.
 
 ## Installation
 
-Open a terminal in your GIMP `plug-ins` folder and run:
-
-```
-git clone https://github.com/777-tanks/gimp-nano-banana.git
-```
+1. Download [gimp-nano-banana.zip](https://github.com/777-tanks/gimp-nano-banana/releases/latest/download/gimp-nano-banana.zip) from the latest release.
+2. Extract it into your GIMP `plug-ins` folder, so that the script ends up at `plug-ins/gimp-nano-banana/gimp-nano-banana.py`. GIMP only finds the plug-in if its folder is named like the script.
+3. Restart GIMP.
 
 | System | `plug-ins` folder for GIMP 3.2 |
 | --- | --- |
@@ -75,9 +73,15 @@ git clone https://github.com/777-tanks/gimp-nano-banana.git
 | Linux | `~/.config/GIMP/3.2/plug-ins` |
 | macOS | `~/Library/Application Support/GIMP/3.2/plug-ins` |
 
-If you download the code as a ZIP instead, name the folder `gimp-nano-banana`. GIMP only finds the plug-in if its folder is named like the script.
+On Linux and macOS, `gimp-nano-banana.py` has to be executable. It already is in the ZIP, but some programs drop that when extracting.
 
-On Linux and macOS, `gimp-nano-banana.py` has to be executable. Restart GIMP afterwards.
+To update, download the new ZIP and replace the old files. Your API key and settings are kept. The [releases page](https://github.com/777-tanks/gimp-nano-banana/releases) lists what changed in each version.
+
+If you prefer git, run this in the `plug-ins` folder instead:
+
+```
+git clone https://github.com/777-tanks/gimp-nano-banana.git
+```
 
 ## API key
 
