@@ -1168,6 +1168,8 @@ class NanoBananaPlugin(Gimp.PlugIn):
     def make_dialog(self, title, width, height, cancel_label="_Cancel", ok_label="_OK"):
         GimpUi.init(EDIT_PROCEDURE)
         dialog = GimpUi.Dialog(title=title, role="nano-banana")
+        # Keep the dialog above GIMP's windows. On Windows, it's hidden while another program is active.
+        GimpUi.window_set_transient(dialog)
         dialog.set_default_size(width, height)
         dialog.add_button(cancel_label, Gtk.ResponseType.CANCEL)
         dialog.add_button(ok_label, Gtk.ResponseType.OK)
